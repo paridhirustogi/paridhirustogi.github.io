@@ -1,7 +1,7 @@
 ---
 layout: post
 title: I attended a symposium in Hawaiʻi. What is my life? 
-date: 2025-12-05
+date: 2026-12-05
 inline: false
 related_posts: false
 ---
