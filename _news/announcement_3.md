@@ -1,6 +1,6 @@
 ---
 layout: post
-title: My first Ph.D. paper was selected as a Research Spotlight in Eos.
+title: My first PhD paper was selected as a Research Spotlight in EOS.
 date: 2025-07-08
 inline: false
 related_posts: false
