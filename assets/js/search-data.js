@@ -53,7 +53,12 @@ ninja.data = [{
             },},{id: "news-",
           title: '',
           description: "",
-          section: "News",},{id: "news-",
+          section: "News",},{id: "news-i-attended-a-symposium-in-hawaiʻi-what-is-my-life",
+          title: 'I attended a symposium in Hawaiʻi. What is my life?',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_12/";
+            },},{id: "news-",
           title: '',
           description: "",
           section: "News",},{id: "news-",
