@@ -71,6 +71,9 @@ ninja.data = [{
           section: "News",},{id: "news-",
           title: '',
           description: "",
+          section: "News",},{id: "news-",
+          title: '',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
