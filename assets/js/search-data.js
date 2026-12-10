@@ -37,8 +37,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/books/";
           },
-        },{id: "news-my-first-ph-d-paper-was-selected-as-a-research-spotlight-in-eos",
-          title: 'My first Ph.D. paper was selected as a Research Spotlight in Eos.',
+        },{id: "news-my-first-phd-paper-was-selected-as-a-research-spotlight-in-eos",
+          title: 'My first PhD paper was selected as a Research Spotlight in EOS.',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_3/";
